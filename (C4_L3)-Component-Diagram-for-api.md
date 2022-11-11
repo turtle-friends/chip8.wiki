@@ -6,7 +6,7 @@ Person(player, "Player", "The person that interacts")
 
 
 Container_Boundary(emulator, "Chip8 Emulator") {
-   Container(gui, "gui", "Window and user handler")
+   Container(gui, "gui", "", "Window and user handler")
    Container_Boundary(api, "api") {
       Component(pipeline, "Pipeline.cpp", "", "Runs Cpu fetch, decode, and execute steps")
       Component(cpu, "Cpu.cpp", "", "Executes instructions")
