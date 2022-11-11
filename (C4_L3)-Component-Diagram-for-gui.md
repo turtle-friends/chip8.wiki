@@ -14,7 +14,7 @@ Container_Boundary(emulator, "Chip8 Emulator") {
       Rel(runner, emulator, "Handles events")
    }
    
-   Container(api, "api")
+   Container(api, "api", "", "All of the Chip8 logic")
    Rel(emulator, api, "May Call")
 }
 ```
