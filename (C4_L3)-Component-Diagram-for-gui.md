@@ -1,6 +1,6 @@
 ```mermaid
 C4Component
-title [Component] Chip 8 Emulator - gui
+title [Component] Chip8 Emulator - gui
 
 Person(player, "Player", "The person that interacts")
 
