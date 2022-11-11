@@ -1,1 +1,1 @@
-Welcome to the Chip 8 wiki! I have added C4 and UML diagrams.
+Welcome to the Chip 8 wiki! I have added C4 and UML diagrams as a reference.
