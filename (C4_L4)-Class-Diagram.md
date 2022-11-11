@@ -35,7 +35,7 @@ class Opcode {
  - Draw(uint8_t, uint8_t, uint8_t)
  - JumpToAddress(uint16_t)
  - Load(uint8_t&, uint8_t)
- + GetInstruction(string): func*
+ + RunInstruction(string): func*
  + GetInstructions(): string
 }
 
