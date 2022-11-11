@@ -35,7 +35,7 @@ class Opcode {
  - Draw(uint8_t, uint8_t, uint8_t)
  - JumpToAddress(uint16_t)
  - Load(uint8_t&, uint8_t)
- + RunInstruction(string): func*
+ + GetInstruction(string): func*
  + GetInstructions(): string
 }
 
@@ -49,6 +49,7 @@ class Cpu {
  - m_st: uint8_t
  + SetRegister(string, void*)
  + GetRegister(string): void*
+ + RunInstruction(string)
 }
 
 class Stack {
