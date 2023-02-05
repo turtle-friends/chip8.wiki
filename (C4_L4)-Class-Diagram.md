@@ -34,8 +34,8 @@ class Opcode {
  -Draw(uint8_t, uint8_t, uint8_t)
  -JumpToAddress(uint16_t)
  -Load(uint8_t&, uint8_t)
- +GetInstruction(string) func_ptr
- +GetInstructions() string
+ +GetInstruction(string): func_ptr
+ +GetInstructions(): string
 }
 
 class Cpu {
@@ -47,20 +47,20 @@ class Cpu {
  -uint8_t m_dt
  -uint8_t m_st
  +SetRegister(string, void*)
- +GetRegister(string) void_ptr
+ +GetRegister(string): void_ptr
  +RunInstruction(string)
 }
 
 class Stack {
  -uint16_t[] m_buf
  +Push(uint16_t)
- +Pop() uint16_t
+ +Pop(): uint16_t
 }
 
 class Ram {
  -uint8_t[] m_buf
  +SetBuffer(uint8_t)
- +GetBuffer() uint8_t[]
+ +GetBuffer(): uint8_t[]
 }
 
 Pipeline *-- Cpu
