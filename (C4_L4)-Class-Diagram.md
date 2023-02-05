@@ -29,7 +29,6 @@ class Pipeline {
 
 class Opcode {
  -map<string, func*> m_instructions
- -Opcode()
  -Add(uint8_t&, uint8_t)
  -Clear()
  -Draw(uint8_t, uint8_t, uint8_t)
@@ -54,14 +53,12 @@ class Cpu {
 
 class Stack {
  -uint16_t[] m_buf
- -Stack()
  +Push(uint16_t)
  +Pop() uint16_t
 }
 
 class Ram {
  -uint8_t[] m_buf
- -Ram()
  +SetBuffer(uint8_t)
  +GetBuffer() uint8_t[]
 }
