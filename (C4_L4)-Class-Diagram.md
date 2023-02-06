@@ -20,10 +20,9 @@ class Emulator {
 }
 
 class Pipeline {
-  #Opcode m_opcodes
-  #Cpu m_cpu
-  #Ram m_ram
-  #Stack m_stack
+  -Cpu m_cpu
+  -Ram m_ram
+  -Stack m_stack
   +Start()
 }
 
@@ -39,6 +38,7 @@ class Opcode {
 }
 
 class Cpu {
+ -Opcode m_opcodes
  -map<string, void*> m_reg
  -uint8_t[] m_v
  -uint8_t m_sp
@@ -64,15 +64,9 @@ class Ram {
 }
 
 Pipeline *-- Cpu
-Pipeline *-- Opcode
+Cpu *-- Opcode
 Opcode o-- Ram
 Opcode o-- Stack
 Runner o-- Emulator
 Emulator o-- Pipeline
-
-<<abstract>> Pipeline
-
-Pipeline <|-- SimplePipeline
-Pipeline <|-- AdvancedPipeline
-
 ```
