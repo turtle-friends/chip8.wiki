@@ -47,7 +47,7 @@ class Cpu {
  -uint8_t m_dt
  -uint8_t m_st
  +SetRegister(string, void*)
- +GetRegister(string): void_ptr
+ +GetRegister(string): ptr<void>
  +RunInstruction(string)
 }
 
@@ -59,8 +59,8 @@ class Stack {
 
 class Ram {
  -uint8_t[] m_buf
- +SetBuffer(uint8_t)
- +GetBuffer(): uint8_t[]
+ +SetAddress(uint8_t, uint8_t)
+ +GetAddress(): ptr<uint8_t>
 }
 
 Pipeline *-- Cpu
