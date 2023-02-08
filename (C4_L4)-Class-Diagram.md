@@ -58,6 +58,7 @@ class Stack {
 }
 
 class Ram {
+ -uint8_t k_RamSize
  -uint8_t[] m_buf
  +SetAddress(uint8_t, uint8_t)
  +GetByte(uint8_t): uint8_t
