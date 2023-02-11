@@ -27,14 +27,14 @@ class Pipeline {
 }
 
 class Opcode {
- -map<string, func*> m_instructions
+ -map<string, func<T...>> m_instructions
  -Add(uint8_t&, uint8_t)
  -Clear()
  -Draw(uint8_t, uint8_t, uint8_t)
  -JumpToAddress(uint16_t)
  -Load(uint8_t&, uint8_t)
- +GetInstruction(string): func_ptr
- +GetInstructions(): string
+ +Decode(string): func_ptr
+ +Instructions(): string[]
 }
 
 class Cpu {
