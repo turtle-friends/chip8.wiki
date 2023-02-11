@@ -27,7 +27,7 @@ class Pipeline {
 }
 
 class Opcode {
- -map<string, func<T...>> m_instructions
+ -map<string, funT> m_instructions
  -Add(uint8_t&, uint8_t)
  -Clear()
  -Draw(uint8_t, uint8_t, uint8_t)
