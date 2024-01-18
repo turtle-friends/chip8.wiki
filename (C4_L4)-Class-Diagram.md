@@ -1,4 +1,3 @@
-```mermaid
 classDiagram
 class Runner {
   +main()
@@ -7,23 +6,20 @@ class Runner {
 class Emulator {
   -uint16_t kHeight
   -uint16_t kWidth
+  -Ram m_ram
+  -Stack m_stack
+  -Cpu m_cpu
   -SDL_Surface* m_background
   -SDL_Event m_evt
   -bool m_quit
   -SDL_Surface* m_screen
   -SDL_Window* m_window
+
   +Emulator()
   +~Emulator()
   -Setup()
   -ShowWindow()
   -Terminate()
-}
-
-class Pipeline {
-  -Cpu m_cpu
-  -Ram m_ram
-  -Stack m_stack
-  +Start()
 }
 
 class Opcode {
@@ -64,10 +60,8 @@ class Ram {
  +GetByte(uint8_t): uint8_t
 }
 
-Pipeline *-- Cpu
 Cpu *-- Opcode
-Opcode o-- Ram
-Opcode o-- Stack
-Runner o-- Emulator
-Emulator o-- Pipeline
-```
+Emulator o-- Cpu
+Emulator o-- Ram
+Emulator o-- Stack
+Runner *-- Emulator
