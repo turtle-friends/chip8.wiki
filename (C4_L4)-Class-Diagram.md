@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
 class Runner {
   +main()
@@ -65,3 +66,4 @@ Emulator o-- Cpu
 Emulator o-- Ram
 Emulator o-- Stack
 Runner *-- Emulator
+```
