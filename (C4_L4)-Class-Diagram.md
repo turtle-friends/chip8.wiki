@@ -7,6 +7,7 @@ class Runner {
 class Emulator {
   -uint16_t kHeight
   -uint16_t kWidth
+  -char* k_title
   -Ram m_ram
   -Stack m_stack
   -Cpu m_cpu
